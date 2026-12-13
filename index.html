@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>你容易被十二系哪类人喜欢？</title>
+<style>
+*{box-sizing:border-box}
+:root{background:#edf0e9;color:#192b23;font:16px "PingFang SC","苹方-简","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif}
+body{margin:0}
+main{max-width:480px;margin:auto;min-height:100svh;padding:24px 24px max(28px,env(safe-area-inset-bottom));background:#fafaf3}
+header{font-size:14px;font-weight:700;border-bottom:1px solid #d9dfd4;padding-bottom:16px;margin-bottom:28px}
+.hero{height:236px;border-radius:26px;background:#dbedc0;position:relative;overflow:hidden;display:grid;place-items:center}
+.orbit{width:175px;height:175px;border:1px solid #45664e;border-radius:50%;position:relative;display:grid;place-items:center}
+.orbit::before,.orbit::after{content:"";position:absolute;border:1px solid #45664e;border-radius:50%;inset:18px -15px;transform:rotate(39deg)}
+.orbit::after{transform:rotate(-39deg)}
+.disc{z-index:1;display:grid;place-items:center;width:93px;height:93px;border-radius:50%;background:#203d30;color:#edffd1;font:48px Georgia}
+h1,h2{line-height:1.18;overflow-wrap:anywhere}
+h1{font-size:clamp(33px,9vw,46px);letter-spacing:-.05em;margin:25px 0 10px}
+h2{font-size:28px;margin:25px 0 16px}
+p{line-height:1.65;color:#42554a}
+.meta{font-size:14px;color:#4a6154}
+button{font:inherit;font-weight:650;cursor:pointer;min-height:48px;border-radius:14px;padding:12px 16px}
+.primary{width:100%;background:#203d30;color:white;border:0;margin-top:18px}
+.primary:disabled{opacity:.48;cursor:default}
+.back{border:0;background:transparent;color:#304d3e;padding-left:0}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}
+.choice{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid #ccd8cc;border-radius:14px;min-height:60px;cursor:pointer;background:white}
+.choice:has(:checked){border-color:#264b37;background:#dbedc0}
+input{accent-color:#264b37;width:18px;height:18px;flex:none;margin:0}
+progress{display:block;width:100%;height:8px;accent-color:#28543a}
+.card{background:#dbedc0;padding:24px;border-radius:24px}
+.card h2{margin-top:6px}
+
+:root{background:#050717;color:#f3f0ff;color-scheme:dark}
+main{position:relative;isolation:isolate;background:radial-gradient(ellipse 130% 43% at 80% 23%,#3342a1aa,transparent 90%),radial-gradient(ellipse 85% 36% at 3% 41%,#593da787,transparent 92%),#0a0b24;box-shadow:0 0 80px #0008}
+main::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(circle,#b2ceff88 1px,transparent 1.5px),radial-gradient(circle,#c9a9ff70 1px,transparent 1.5px);background-size:31px 41px,67px 53px;background-position:0 9px,13px 1px;mask-image:linear-gradient(black,#0009 42%,transparent 92%)}
+header{border-color:#aab6ff45;color:#cad1fa;letter-spacing:.12em;margin-bottom:20px}
+.hero{height:245px;background:radial-gradient(ellipse at 46% 66%,#99c7ffac,transparent 62%),radial-gradient(ellipse at 66% 9%,#a491ff9c,transparent 55%),#141945a0;border:1px solid #c6cbff6b;border-radius:3px;box-shadow:inset 0 0 0 5px #0a0d3c38}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(#07092366 .6px,transparent .9px);background-size:3px 3px;pointer-events:none}
+.disc{border-radius:0;background:#edebff;width:67px;height:67px;clip-path:polygon(43% 0,57% 0,57% 29%,71% 29%,71% 43%,100% 43%,100% 57%,71% 57%,71% 71%,57% 71%,57% 100%,43% 100%,43% 71%,29% 71%,29% 57%,0 57%,0 43%,29% 43%,29% 29%,43% 29%)}
+.orbit,.orbit::before,.orbit::after{border-color:#e1e9ff80}
+.pixel{position:absolute;z-index:1;width:18px;height:18px;background:#e1d7ff;clip-path:polygon(44% 0,56% 0,56% 32%,68% 32%,68% 44%,100% 44%,100% 56%,68% 56%,68% 68%,56% 68%,56% 100%,44% 100%,44% 68%,32% 68%,32% 56%,0 56%,0 44%,32% 44%,32% 32%,44% 32%)}
+.pixel:first-of-type{top:21%;left:17%}.pixel:nth-of-type(2){bottom:21%;right:15%;scale:.67;background:#bcf7ee}.pixel:nth-of-type(3){top:23%;right:21%;scale:.42}
+h1{letter-spacing:-.04em;margin-top:24px}
+p,.meta,.back{color:#d4d8f5}
+.primary{background:#dcd6ff;color:#17123b;box-shadow:0 4px 0 #a19de1;border-radius:5px}
+.choice{background:#151b42;border-color:#6976bc;border-radius:5px}
+.choice:has(:checked){background:#303d81;border-color:#dcd6ff}
+input,progress{accent-color:#c5b6ff}
+.card{background:#22285a;border:1px solid #9b9be5;border-radius:5px}
+
+.reveal{min-height:calc(100svh - 105px);display:grid;align-content:center;text-align:center;padding-bottom:42px}
+.reveal h2{font-size:clamp(19px,6vw,26px);margin:12px 0}
+.reveal strong{display:block;color:#ddd3ff;font-size:clamp(42px,13vw,64px);line-height:1.18;margin-top:9px;letter-spacing:.07em}
+.portrait{height:clamp(215px,65vw,310px);position:relative;display:grid;place-items:center;isolation:isolate;background:radial-gradient(ellipse at 50% 58%,#7066dcaa,transparent 67%)}
+.portrait img{position:relative;z-index:1;max-height:77%;max-width:67%;object-fit:contain;filter:drop-shadow(0 2px 16px #9aa6ff70)}
+.halo{position:absolute;width:70%;aspect-ratio:1;border-radius:50%;border:1px solid #acbbff60;box-shadow:0 0 38px #9c83ff49,inset 0 0 28px #9c83ff49;transform:rotate(-17deg) scaleY(.72)}
+.portrait .pixel:first-of-type{left:11%}.portrait .pixel:nth-of-type(2){right:12%}
+.matches{list-style:none;padding:0;display:grid;gap:12px}
+.matches li{display:grid;grid-template-columns:1fr auto;gap:8px;border:1px solid #abbbff44;background:#151a42;padding:13px}
+.matches progress{grid-column:1/-1}
+.reading{margin-top:22px}.reading h3:first-child{margin-top:0}.reading p:last-child{margin-bottom:0}
+
+.reveal:has(.character) .portrait{height:clamp(130px,36vw,158px)}
+.reveal:has(.character) .halo{width:56%;max-height:150px}
+.character{margin:4px 0 0;padding:8px 0 0;background:radial-gradient(ellipse 45% 58% at 50% 62%,#8179ed63,transparent 95%)}
+.character img{display:block;height:clamp(160px,48vw,218px);max-width:72%;margin:auto;object-fit:contain;filter:drop-shadow(0 2px 16px #9aa6ff70)}
+.character figcaption{color:#d4d8f5;font-size:13px;margin-top:8px}
+
+main[data-texture] {
+  background: radial-gradient(ellipse 95% 390px at 50% 240px, var(--result-glow), transparent 95%), var(--result-base);
+}
+main[data-texture]::before {
+  background-image: var(--result-texture), radial-gradient(circle, var(--result-accent) 1px, transparent 1.6px);
+  background-size: var(--texture-size, 58px 58px), 67px 53px;
+  opacity: .29;
+  mask-image: linear-gradient(black, #000b 480px, transparent 1000px);
+}
+main[data-texture="grid"] { --result-texture: repeating-linear-gradient(90deg, transparent 0 19px, #ffffff35 19px 20px); --texture-size: 20px 100%; }
+main[data-texture="waves"] { --result-texture: repeating-radial-gradient(ellipse at 50% 100%, transparent 0 13px, #ffffff4f 14px 15px, transparent 16px 23px); --texture-size: 150px 78px; }
+main[data-texture="orbit"] { --result-texture: radial-gradient(ellipse at center, transparent 43%, #ffffff58 44% 45%, transparent 47%); --texture-size: 100px 42px; }
+main[data-texture="bubbles"] { --result-texture: radial-gradient(circle at 31% 29%, transparent 9px, #ffffff6f 10px, transparent 11px); --texture-size: 74px 84px; }
+main[data-texture="facets"] { --result-texture: repeating-conic-gradient(from 45deg, #ffffff30 0 25%, transparent 0 50%); --texture-size: 48px 48px; }
+main[data-texture="sparks"] { --result-texture: radial-gradient(ellipse 2px 7px at 58% 50%, var(--result-accent) 70%, transparent), radial-gradient(circle, var(--result-accent) 1px, transparent 1.6px); }
+main[data-texture="vines"] { --result-texture: radial-gradient(ellipse at 10% 35%, transparent 29%, #ffffff55 30% 32%, transparent 33%); --texture-size: 68px 78px; }
+main[data-texture="hearts"] { --result-texture: radial-gradient(circle at 44% 38%, var(--result-accent) 2px, transparent 3px), radial-gradient(circle at 56% 38%, var(--result-accent) 2px, transparent 3px), conic-gradient(from -45deg at 50% 47%, var(--result-accent) 90deg, transparent 0); --texture-size: 64px 64px; }
+main[data-texture="hearts"]::before { background-image: radial-gradient(circle at 44% 38%, var(--result-accent) 2px, transparent 3px), radial-gradient(circle at 56% 38%, var(--result-accent) 2px, transparent 3px), radial-gradient(ellipse 3px 4px at 50% 44%, var(--result-accent) 50%, transparent); background-size: 64px 64px; }
+main[data-texture] .portrait, main[data-texture] .character { background: radial-gradient(ellipse at 50% 62%, color-mix(in srgb, var(--result-glow), transparent 20%), transparent 72%); }
+main[data-texture] :is(.disc,.pixel) { background: var(--result-accent); }
+main[data-texture] .halo { border-color: color-mix(in srgb, var(--result-accent), transparent 62%); box-shadow: 0 0 28px color-mix(in srgb, var(--result-accent), transparent 83%); }
+main[data-texture] .reveal strong { color: var(--result-accent); }
+main[data-texture] :is(.matches li,.reading) { background: color-mix(in srgb, var(--result-base) 80%, var(--result-accent)); border-color: color-mix(in srgb, var(--result-accent), transparent 65%); }
+main[data-texture] progress { accent-color: var(--result-accent); }
+
+main[data-texture] {
+  background: radial-gradient(ellipse 110% 550px at 50% 230px, var(--result-glow), transparent 95%), var(--result-base);
+}
+main[data-texture] .portrait, main[data-texture] .character {
+  background: radial-gradient(ellipse at 50% 62%, color-mix(in srgb, var(--result-accent) 22%, transparent), transparent 72%);
+}
+.result-symbol {
+  z-index:1;color:var(--result-accent);font:700 clamp(57px,19vw,86px)/1 "Apple Symbols","Segoe UI Symbol",system-ui,sans-serif;
+  text-shadow:0 0 22px color-mix(in srgb,var(--result-accent) 52%, transparent),0 4px 0 #0004;
+}
+main[data-texture] :is(.matches li,.reading){
+ background:color-mix(in srgb,var(--result-base) 86%,var(--result-accent));
+}
+
+.result-symbol img{display:block;width:112px;height:112px;image-rendering:pixelated}
+.roster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.roster article{text-align:center;padding:10px 5px 17px;border:1px solid #c3caff58;background:radial-gradient(ellipse at 50% 56%,color-mix(in srgb,var(--character-color) 40%,#202143),#171933 88%)}
+.roster h2{font-size:20px;margin:0 0 8px;color:var(--character-color)}
+.roster-image{width:90%;height:144px;object-fit:contain}
+.motif{width:63px;height:63px;display:block;margin:auto;image-rendering:pixelated}
+.gallery-link{display:block;width:fit-content;margin:18px auto 0;padding:10px;color:#ded6ff;text-underline-offset:4px}.gallery-return{margin:0;padding-left:0}
+
+main[data-texture] :is(.matches li,.reading){
+  background:color-mix(in srgb,var(--result-accent) 11%,transparent);
+  border-color:color-mix(in srgb,var(--result-accent) 28%,transparent);
+}
+main[data-texture] .reveal{min-height:min(760px,88svh)}
+.reading li + li{margin-top:8px}
+.pairings dt{font-weight:700}
+.pairings dd{margin:4px 0 14px}
+.pairings dd:last-child{margin-bottom:0}
+
+main[data-result="依赖系"] {
+  --result-base: #f7e4ed !important;
+  --result-glow: #f3c9dc !important;
+  --result-accent: #99466d !important;
+  color: #542c43;
+  color-scheme: light;
+}
+main[data-result="依赖系"] :is(header, p, .back, .gallery-link) { color: #653a51; }
+main[data-result="依赖系"] header { border-color: #ad5c8430; }
+main[data-result="依赖系"] :is(.matches li, .reading) {
+  background: #fff8fc9c;
+  border-color: #ae648a31;
+}
+main[data-result="依赖系"] .primary {
+  background: #efd0e0;
+  color: #542c43;
+  box-shadow: 0 4px 0 #deb1c8;
+}
+
+main[data-result] #screen { text-align:center; }
+main[data-result] .reading ol { list-style-position:inside; padding-inline:0; }
+main[data-result] .matches li { grid-template-columns:1fr; justify-items:center; }
+main[data-result] .pairing-group { padding:14px 4px; }
+main[data-result] .pairing-group + .pairing-group { border-top:1px solid color-mix(in srgb,var(--result-accent) 25%,transparent); }
+main[data-result] .pairing-group dd { margin:6px 0 0; }
+.pairing-portraits { display:flex; justify-content:center; flex-wrap:wrap; gap:8px; margin-top:8px; }
+.pairing-portraits img { width:62px; height:74px; object-fit:contain; }
+
+main[data-result][data-light] {
+  color:color-mix(in srgb,var(--result-accent) 70%,#241824);
+  color-scheme:light;
+}
+main[data-result][data-light] :is(header,p,.back,.gallery-link) { color:inherit; }
+main[data-result][data-light] :is(.matches li,.reading) { background:#fffafcb0; }
+main[data-result][data-light] .primary { background:color-mix(in srgb,var(--result-base) 75%,var(--result-accent));color:inherit;box-shadow:0 4px 0 color-mix(in srgb,var(--result-base) 60%,var(--result-accent)); }
+
+
+main[data-result="清醒系"]::before { background-image:radial-gradient(circle at 24% 32%,#4d8b5f 1px,transparent 2px),radial-gradient(circle at 76% 68%,#85a977 1.5px,transparent 2.5px);background-size:43px 47px,71px 59px; }
+main[data-result="轻浮系"]::before { background-image:radial-gradient(circle at 30% 28%,#bb8537 1px,transparent 2px),radial-gradient(circle at 63% 72%,#d39a49 2px,transparent 3px);background-size:48px 52px,83px 73px; }
+main[data-result="守护系"]::before { background-image:radial-gradient(circle at 22% 40%,#906a50 1px,transparent 2px),radial-gradient(circle at 70% 65%,#ad8a71 1.5px,transparent 2.5px);background-size:36px 50px,68px 79px; }
+main[data-result="浮力系"]::before { background-image:radial-gradient(circle at 21% 32%,#667a9a 1px,transparent 2px),radial-gradient(circle at 73% 64%,#fff 2px,transparent 3px),radial-gradient(circle at 45% 14%,#8393b0 1.5px,transparent 2.5px);background-size:49px 57px,83px 77px,133px 97px;opacity:.44; }
+
+main[data-result="浮力系"] {
+  background: radial-gradient(ellipse 92% 310px at 49% 305px,#eaf0fab5,transparent),
+              linear-gradient(160deg,#b5bfcd,var(--result-base) 720px,#dce3eb);
+}
+main[data-result="浮力系"]::before { opacity:.62; }
+
+main[data-result="浮力系"]::before {
+  background-image:radial-gradient(circle at 21% 32%,#fff9 1px,transparent 2px),
+                   radial-gradient(circle at 73% 64%,#fffc 1.6px,transparent 2.5px),
+                   radial-gradient(circle at 45% 14%,#edf4ffbb 1.2px,transparent 2px);
+  opacity:.85;
+}
+main[data-result="浮力系"] :is(.reveal h2,.reveal strong,header) {
+  color:#fff;
+  text-shadow:0 1px 3px #536176a0,0 0 9px #53617680;
+}
+main[data-result="浮力系"] :is(.disc,.pixel) { background:#fff; }
+main[data-result="浮力系"] .halo { border-color:#f5f9ff8c; }
+main[data-result="浮力系"] .character {
+  background:radial-gradient(ellipse at 50% 53%,#f8fbff9e,transparent 67%),
+             repeating-radial-gradient(ellipse at 50% 81%,#eef5ff00 0 5px,#eef5ff21 7px,transparent 9px);
+  mask-image:radial-gradient(ellipse 70% 87% at 50% 54%,#000 61%,transparent);
+}
+.reading p{line-height:1.85}
+.pull,.bonus strong{display:block;text-align:center;line-height:1.65;padding:16px 0 0;border-top:1px dashed currentColor;margin-top:16px;font-size:1.14rem}
+.bonus{text-align:center}.bonus summary{cursor:pointer;font-weight:700;line-height:2}
+
+button.choice{color:#f6f5ff;font-weight:500;text-align:left;line-height:1.55;touch-action:manipulation}
+.choice:before{content:'';width:16px;height:16px;border:1px solid #a6ade2;border-radius:50%;flex:none}
+.choice[aria-pressed=true]{background:#344186;border-color:#e5dfff}
+.choice[aria-pressed=true]:before{background:#ded6ff;box-shadow:inset 0 0 0 4px #344186}
+main[data-result] .card.reading{border-radius:21px;box-shadow:inset 0 1px 0 #ffffff42,0 10px 24px #22143d10;padding:24px clamp(17px,5vw,26px);position:relative}
+main[data-result] .card.story{background-image:radial-gradient(ellipse at 50% 0%,#ffffff20,transparent 62%);margin-top:32px}
+.story .seal{display:flex;align-items:center;justify-content:center;gap:10px;font:700 12px monospace;letter-spacing:2px;margin:0 auto 12px}
+.seal:before,.seal:after{content:'';width:19%;height:1px;background:linear-gradient(90deg,transparent,currentColor);opacity:.46}
+.seal:after{transform:scaleX(-1)}
+.seal svg{width:21px;height:21px;fill:currentColor}
+.story h3,.reading.guide h3{margin:0 0 16px;letter-spacing:.06em;font-size:1.22rem;text-wrap:balance}
+main[data-result] .story p{font-size:16px;line-height:1.92;color:inherit;text-wrap:pretty;margin:0}
+.story p+p{margin-top:12px!important}
+.story .pull,.guide li,.bonus strong{border:0;border-radius:14px;padding:15px;background:color-mix(in srgb,currentColor 7%,transparent)}
+.story .pull:before{content:'✦  初识引力  ✦';display:block;font-size:12px;letter-spacing:.16em;margin-bottom:7px}
+.guide ol{list-style:none;counter-reset:hook}
+.guide li:before{counter-increment:hook;content:'0' counter(hook);font:bold 13px monospace;display:block;margin-bottom:6px}
+.guide h3:nth-of-type(2){border-top:1px dashed color-mix(in srgb,currentColor 26%,transparent);padding-top:20px;margin-top:22px}
+main[data-result] .matches li{border-radius:14px}
+.bonus summary:after{content:'  ✦'}
+</style>
+<main>
+<header>十二系人格测试</header>
+<section id="screen"></section>
+</main>
+<script>
+const questions = [["周末一整天没人找你，到晚上你会",[["会主动问一圈朋友在干嘛，一个人待着有点空",0,6],["出门乱逛，碰上谁算谁",1,8],["早就安排好了自己的事，没人找正好",5,4],["看那天累不累",null,null]]],["半夜三点醒了，睡不着，你会",[["刷手机，看到有意思的就发给朋友",1,11],["翻聊天记录，从很早的地方往回翻",2,4],["给某个人发一句“睡了吗”，然后删掉",6,2],["起来喝口水，回去接着睡",null,null]]],["你一个人在家，窗外下雨，你会",[["觉得有点闷，想找个人说话",2,6],["关掉大灯只留一盏，觉得这样正好",3,4],["泡杯热的，坐着听一会儿雨",7,5],["该干嘛干嘛",null,null]]],["有人夸你“你这个人挺有意思的”，你会",[["说“还行吧”，心里其实记住了",3,2],["笑一下，不太接话",4,5],["顺着聊起自己最近在琢磨的怪事",8,1],["说声谢谢，没多想",null,null]]],["排了很久的队，前面有人插队，你会",[["不出声，但会在心里把这件事记一天",4,3],["直接说“后面排着”",9,5],["先看一眼队伍，判断值不值得说",5,10],["看当时赶不赶时间",null,null]]],["朋友临时取消了你期待很久的约，你会",[["说没事，然后把那天重新安排掉",5,11],["会有点失落，还问了一句“那下次什么时候”",6,2],["先问他是不是遇到什么事了",10,0],["看我期待到什么程度",null,null]]],["你搬家，一个人搬完最后一箱，天已经黑了，你会",[["坐在箱子上，突然很想给谁打个电话",6,2],["觉得这一刻挺好，没有告诉任何人",7,4],["拍张照发出去，配一句玩笑",11,1],["只想赶紧洗澡睡觉",null,null]]],["你有一个别人都不理解的小爱好，你会",[["自己玩，不解释",7,4],["忍不住跟人讲，讲得眼睛发亮",8,11],["会想找个人一起玩",0,6],["看对象是谁",null,null]]],["群聊里有人开了个不太好笑的玩笑，说的正是你，你会",[["回一句更离谱的，把场子接住",8,1],["直接说“这个不好笑”",9,5],["装没看见，转头聊别的",1,11],["看是谁开的",null,null]]],["你花了很久做的东西被人挑了毛病，你会",[["当面问清楚到底哪里不行",9,5],["先护住自己那部分，再说别的",10,0],["表面说知道了，回去难受很久",2,3],["看挑毛病的人懂不懂",null,null]]],["朋友喝多了在路边哭，你会",[["把人送回家，顺手把该处理的都处理了",10,0],["先逗他笑，等他情绪过去再说",11,1],["站在旁边不说话，等他自己开口",3,4],["看我跟这个朋友熟不熟",null,null]]],["深夜一个人走回家，路灯一盏一盏往后过，你脑子里在想",[["回去要不要给谁发条消息，说今天挺好的",11,0],["想把今天的事讲给某个人听，哪怕很琐碎",0,6],["什么都没想，只听见自己的脚步声",4,7],["明天吃什么",null,null]]],["同事把自己的活推给你，说“你比较快”，你会",[["接下来，做完还问他要不要帮忙看一遍",0,10],["笑着推回去，说“我也慢”",1,8],["说这次可以，下次提前讲",5,9],["看领导在不在旁边",null,null]]],["一群人吃饭，点菜的时候没人说话，你会",[["随便点两个，先把气氛弄起来",1,11],["一直问别人想吃什么，怕自己点错",2,10],["跟着最熟的那个人点一样的",6,3],["看有没有我想吃的",null,null]]],["有人在你面前说另一个朋友的坏话，你会",[["会很难受，还替那个人解释两句",2,10],["不接话，也不附和",3,5],["不评价，但会想着要不要提醒那个人一句",7,10],["看说的是谁",null,null]]],["刚认识的人问你“你平时都干嘛”，你会",[["说“没什么特别的”，然后就不说了",3,4],["挑一件真的想讲的事，讲得很细",4,7],["讲一个只有我自己觉得好笑的点",8,1],["看对方好不好聊",null,null]]],["团队里出了错，但没人承认，你会",[["先看流程哪里出了问题，再说责任",5,10],["直接点出来是谁的问题",9,5],["什么都不说，但会记住这件事",4,3],["看会不会牵连到我",null,null]]],["朋友失恋了，凌晨给你打电话，你会",[["听着，帮他把事情一条条理清",5,10],["一直陪着，直到他说困了",10,6],["会问“那你还喜欢他吗”，问很多遍",6,2],["看我第二天上不上班",null,null]]],["家里人对你提了一件你不太想答应的事，你会",[["会答应，怕他们失望",6,10],["先应下来，再慢慢想办法",7,11],["笑着说“再说吧”，先把气氛缓下来",11,1],["看是什么事",null,null]]],["你帮了别人一个大忙，对方一直道谢，你会",[["说不用谢，然后很快换话题",7,3],["讲一堆这件事里好玩的细节",8,11],["说“下次有事也找我”",0,10],["看关系远近",null,null]]],["有人在饭桌上讲了一个你不认同的观点，还很响，你会",[["用一句离谱的比喻把话题带走",8,1],["直接说“我不这么觉得”",9,5],["低头吃饭，等这一轮过去",1,7],["看在场都有谁",null,null]]],["你带的新人犯了错，被上面问到，你会",[["先把事扛下来，回头再跟他说",10,0],["如实说清是谁做的",9,5],["先看他的反应，怕他受打击",2,7],["看错得大不大",null,null]]],["朋友聚会到一半，有人开始聊很沉重的话题，你会",[["把话题往轻松的地方带",11,1],["认真听，还替人挡了几句",10,0],["不说话，但一直在场",3,4],["看是谁提起的",null,null]]],["很久没联系的朋友突然发来一句“在吗”，你会",[["回“在，怎么了”，然后等他讲",11,10],["先想他是不是遇到难处了，直接问要不要帮忙",0,10],["过一会儿再回，先想想怎么接",4,5],["看是谁",null,null]]],["有个你有点在意的人，回你消息变慢了，你会",[["主动再发一条，把话题续上",0,11],["假装不在意，转头聊别的",1,3],["该忙忙，他回就接",5,4],["说不上来",null,null]]],["他记得你随口提过的一家店，还说哪天带你去",[["说“好啊”，但没往心里放",1,3],["会反复想这句话是不是客气",2,4],["会开始查那家店几点关门",6,0],["看我当时忙不忙",null,null]]],["他心情不好，但没有说，你会",[["一直问，问到他讲",2,0],["假装没发现，但会多待一会儿",3,7],["留一句“想说的时候我在”，然后不追问",7,5],["看他平时怎么处理情绪",null,null]]],["你有点在意的人，突然给你发了一首很难懂的歌，你会",[["循环一整晚，但不告诉他",3,4],["去查歌词、查歌手、查他之前提过的所有线索",4,8],["回他一个更冷的梗",8,1],["听完就算了",null,null]]],["他跟别人也聊得很好，你会",[["不会说什么，但心里会淡一点",4,3],["会明确问一句“你们是什么关系”",9,5],["觉得正常，各交各的朋友",5,7],["看我有多在意",null,null]]],["他问你能不能陪他去一个很无聊的场合",[["问清是什么事，再决定",5,9],["答应，还会提前问要注意什么",6,10],["答应，也顺手帮他把东西准备好",10,0],["看我那天想不想出门",null,null]]],["他说了一句“有你在真好”，你会",[["会记很久，还会想他是不是对谁都这么说",6,2],["说“嗯”，然后把这句话放心里",7,3],["回他一句玩笑，把那句话轻轻带过去",11,1],["看他说这话时的样子",null,null]]],["半夜两点，他说“出来吧”，你会",[["先问他怎么了",7,10],["问“去哪”，然后开始想穿什么",8,11],["下楼，还会带一杯热的",0,10],["看我第二天有没有事",null,null]]],["他做了件让你不太舒服的事，但没意识到",[["用一句奇怪的话点他一下",8,1],["直接说“这个我不喜欢”",9,5],["不说，但下次会离远一点",1,3],["看是什么事",null,null]]],["他忽然说“我好像有点喜欢你”，你会",[["先问他喜欢我什么",9,5],["说“让我想想”，还替他担心是不是太冲动",10,0],["笑着问“你是不是对很多人都这么说”",2,1],["笑一下，不正面回",null,null]]],["你们约好周末，他临时说想一个人待着",[["说行，然后问他要不要带点什么",10,0],["说“那你好好休息”，自己重新安排",11,5],["回“随便”，心里其实有点凉",3,2],["看这是第几次",null,null]]],["暧昧到某个程度，谁都没先开口，你会",[["用一句玩笑把话挑明，看他怎么接",11,8],["主动多做一点，等他自己开口",0,10],["继续等，觉得说了就不一样了",4,3],["看谁先撑不住",null,null]]],["在一起之后，他开始每天问你在哪、和谁",[["一条条报，怕他多想",0,6],["说“你查岗啊”，把话挡回去",1,9],["说清楚这样我不舒服",5,9],["看他是关心，还是不安",null,null]]],["他忘了你提过三次的事，你会",[["不提了，下次自己去",1,3],["会难过，还会再提一次",2,0],["说“我跟你讲过三次”，然后看他反应",6,9],["看我提的时候他在不在状态",null,null]]],["你们吵架，他摔门出去了",[["追出去",2,0],["坐在原地，等他回来",3,4],["先把灯留着，等他自己回来",7,10],["看是谁的错",null,null]]],["你发现他删了和你的聊天记录",[["不问，但会记很久",3,9],["反复想是哪一段",4,2],["直接问他，但用开玩笑的语气",8,1],["看删的是哪一段",null,null]]],["他说“我们别太黏”，你会",[["说好，然后真的收回去",5,3],["问清楚他到底什么意思",9,5],["会难受，但不说",4,2],["看我当时怎么想",null,null]]],["他要去另一个城市工作，问你要不要一起",[["先算清楚现实条件",5,9],["说“你去哪我去哪”",6,0],["先问这个决定里有没有我",10,0],["要看他去多久",null,null]]],["他连着几天心情很差，什么也不说",[["一直陪着，怕他一个人",6,10],["安静地待着，把该做的做了",7,10],["想办法逗他，先把气氛拉起来",11,1],["看他愿不愿意讲",null,null]]],["分开一段时间后，你发现自己还是会想起他",[["会想他过得好不好，但不联系",7,4],["突然给他发一条很奇怪的消息",8,1],["找个理由联系他",0,6],["看是哪一天",null,null]]],["他当着朋友的面开了你一个不太好笑的玩笑",[["回一个更离谱的，把场子接住",8,11],["当场说不喜欢这样",9,5],["笑着接，回去就淡了",1,3],["看玩笑重不重",null,null]]],["你们冷战到第三天，他先找你了",[["先把这三天说清楚",9,5],["立刻软下来",10,0],["说“我本来想先找你的”",2,6],["看他是怎么开口的",null,null]]],["如果这段关系结束，你最难受的是",[["没人再需要我",10,6],["没人再陪我熬夜聊天",11,1],["那些没说出口的话",3,4],["说不上来，看是哪一天",null,null]]],["很久以后回想这段关系，你希望自己被人记住的是",[["跟我在一起的时候，他轻松过",11,7],["我对他真的很好",0,10],["我从来没有说过全部",4,3],["没想过",null,null]]]];
+const results = [["重力系", "你会接受他的照顾，还会认真回一句“谢谢”。对他来说这句是回音，他会为这句回音继续给。", "他给得越来越多。你接住，关系会很暖但很密；你不接，他会以为是自己给得不够。", "他的爱是有重量的。别把“被照顾”当成默认配置。", ["找你的次数变多，理由越来越牵强", "记住你的作息、口味、吃什么药", "你回慢一点，他连发三条，又不承认自己在等"], "轻浮系（他用玩笑躲开这份重量）、浮力系（他想把事托轻，他却只想给重）。"], ["轻浮系", "你不催承诺，玩得起。他觉得和你在一起不会被捆住，也不会被追问“我们到底算什么”。", "他会一直保持半步距离，直到某天他自己想靠近。你越急，他退得越快。", "他退的时候不是不喜欢，是怕；但也可能一直退，退成没有。", ["什么都不说，但每天出现在你消息列表最上面", "会约你，从不约下一次", "你一认真他就退半步，你一松他又凑回来"], "依赖系（要他一句准话）、郁娇系（要反复确认）。"], ["郁娇系", "你回应稳定，也肯把话说完。他第一次觉得不用反复确认“你还在不在”。", "他会先用力过猛，再慢慢松下来。撑过前三个月，后面会轻松很多。", "你的耐心会被当成理所当然，要留一部分给自己。", ["半夜发“你睡了吗”，其实是在确认你还在", "反复问“你是不是不喜欢我了”", "你一句普通的关心，他能记一个星期"], "清醒系（觉得情绪没必要）、傲沉系（只给冷，不给回应）。"], ["傲沉系", "你不追问，也不急着拆穿他。他在你面前不用一直端着。", "先冷后热。热起来的时候，他比谁都不放。", "他说的“没事”，通常是“有事，但我不想先说”。", ["嘴上说“随便”“无所谓”，但记得你说过的每一句", "在你看不见的地方做完很多事，事后一句不提", "偶尔突然说一句很直的话，说完立刻找补"], "轻浮系（两个都在躲，永远见不了面）、守护系（一直被照顾，他会觉得自己没用）。"], ["深海系", "你安静但不空，也不急着定义关系。他不用在你面前表演热闹。", "两个人都慢，会拖很久才说破；说破那天，关系反而比谁都快稳。", "你们都在等对方先开口，可能等成错过。", ["深夜发一段很长的话，第二天早上又撤回", "记住你所有不重要的小事，比如你不吃香菜", "不说想你，但会突然出现在你楼下"], "轻浮系（太快太吵）、电波系（频率永远对不上）。"], ["清醒系", "你有自己的节奏，不查岗也不追问。他第一次遇到一个“不用解释也不会被追着问”的人。", "他先看清，再投入。投入以后很稳，但很难被推动。", "你把“都行”当客气，他会当成不在意。", ["开始主动报备行程，虽然他觉得没必要", "你说“随便”，他会给你两个方案", "你忙的时候不打扰，你收工那一刻他出现"], "郁娇系（要反复确认）、电波系（跟不上他的跳跃）。"], ["依赖系", "你愿意被照顾，也肯示弱。他终于不用一个人待着。", "他会很快进入高密度，快到你要定节奏。", "你一旦成为他的全部，抽身就很难。", ["你随口说过的事，他记着并且做了", "一天里问好几次“你在干嘛”", "你说一句“最近有点累”，他能把自己的安排全改"], "轻浮系（不给确定）、清醒系（给不了他要的密度）。"], ["月光系", "你不索取，也能自己发光。这让他敢靠近一点，不用担心变成负担。", "温柔但远。你不主动，他会一直站在光里看着。", "他怕成为负担，所以从不说自己也需要。", ["帮你把事做完，然后退到一边", "你说难过，他不追问，只留一句“我在”", "记得你的忌口、你的药、你说过怕冷"], "依赖系（一直索取，会把他耗空）、地雷系（他受不了当场对峙）。"], ["电波系", "你接得住他的跳跃，不要求每句话都有解释。", "先像朋友，再突然很近。中间的过渡他从来不打招呼。", "他不是不认真，是在用别的语言认真；但你可能一直听不懂。", ["发一首很难懂的歌给你，等你回", "用只有你们两个人懂的说法给你起外号", "半夜两点说“出来吧”，地点很奇怪"], "清醒系（想要逻辑和理由）、依赖系（想要稳定节奏）。"], ["地雷系", "你说到做到，边界清楚。他不用猜哪句是玩笑、哪句是试探。", "他会反复试探你的底线，确认你不会突然消失；确认之后，他反而很忠。", "你的“随便”，在他那里等于踩线。", ["提前把界限讲清楚，讲完又怕自己太麻烦", "突然问你“你是不是有事没说”", "生气时不吵，安静到你主动发现"], "轻浮系（说不清界限）、浮力系（他想把事说清，对方一直打岔）。"], ["守护系", "你会求助，也肯被保护。他终于有位置可站，不用一直做那个什么都能扛的人。", "他先做你的墙，再慢慢学着靠岸。关键是你偶尔要问一句“你还好吗”。", "他一直承重，会累，但不会讲。", ["你说累，他第二天把事情都安排好了", "什么都替你挡，事后才告诉你", "从不说自己也累，问他就说“没事”"], "电波系（不按他的路子走，他会不安）、傲沉系（互相都不肯先示弱）。"], ["浮力系", "你不把气氛弄沉，也会自救。他不用一直用力托着你。", "轻松但可靠。真正重的事，他需要很久才敢接。", "他把沉重藏得很好，别以为他没有。", ["你低落的时候他不劝，只讲个笑话待在旁边", "什么时候找他都在", "一提到重的东西他就换话题，但人没走"], "重力系（太密太重）、地雷系（要把每句话钉死）。"]];
+const resultThemes = {"重力系":["#64282d","#b44a4d","#ffd4cf","orbit"],"轻浮系":["#fbf1d5","#f7e1a5","#755321","bubbles"],"郁娇系":["#f8d9eb","#f5b5dc","#94265f","hearts"],"傲沉系":["#182459","#435fbd","#d0deff","facets"],"深海系":["#b8e3fa","#80c9f2","#184d75","waves"],"清醒系":["#e7f3e4","#cbe8cd","#376448","grid"],"依赖系":["#442035","#924967","#ffcada","hearts"],"月光系":["#f1eef9","#fffaf2","#60567f","waves"],"电波系":["#e3f0f3","#cedafa","#415d79","grid"],"地雷系":["#fcf0bd","#fbe08c","#8c2939","sparks"],"守护系":["#f1e6dc","#e5cbb4","#735144","grid"],"浮力系":["#aeb8c6","#e1e7ef","#47566b","orbit"]};
+const roster = [["重力系","assets/character-0.webp","assets/symbol-0.png","#d998bc"],["轻浮系","assets/character-1.webp","assets/symbol-1.png","#faae79"],["郁娇系","assets/character-2.webp","assets/symbol-2.png","#ff76bb"],["傲沉系","assets/character-3.webp","assets/symbol-3.png","#98a1ff"],["深海系","assets/character-4.webp","assets/symbol-4.png","#69d4fc"],["清醒系","assets/character-5.webp","assets/symbol-5.png","#b9ed7c"],["依赖系","assets/character-6.webp","assets/symbol-6.png","#f6a9ce"],["月光系","assets/character-7.webp","assets/symbol-7.png","#f7dda7"],["电波系","assets/character-8.webp","assets/symbol-8.png","#93dbff"],["地雷系","assets/character-9.webp","assets/symbol-9.png","#ffd65b"],["守护系","assets/character-10.webp","assets/symbol-10.png","#f8b878"],["浮力系","assets/character-11.webp","assets/symbol-11.png","#ccd0fa"]];
+const pairings = [["", "×", "", "", "", "◇", "●", "○", "×", "◇", "●", ""], ["×", "", "", "", "", "○", "×", "", "●", "×", "", "●"], ["", "", "", "×", "○", "×", "●", "×", "", "◇", "●", ""], ["", "", "×", "", "●", "○", "", "●", "", "", "×", ""], ["", "", "◇", "●", "", "●", "", "", "◇", "", "○", "×"], ["○", "◇", "×", "◇", "●", "", "", "", "×", "●", "", "◇"], ["●", "×", "●", "", "", "", "", "", "", "", "○", ""], ["◇", "", "×", "●", "", "", "", "", "", "×", "×", ""], ["×", "●", "", "", "○", "×", "", "", "", "", "◇", "●"], ["○", "×", "○", "", "", "●", "", "×", "", "", "◇", "×"], ["●", "", "●", "×", "◇", "", "◇", "×", "○", "○", "", ""], ["", "●", "", "", "×", "○", "", "", "●", "×", "", ""]];
+const relationshipLogic = ["用“给”确认关系存在，付出即安全", "用不认真保护自己，靠近但不落地", "靠反复确认“你还在”维持安全感", "先摆冷，把热藏在后面；被看穿会慌", "情绪在水下，表达延迟；用沉默承载", "先看清再投入，关系要能站得住", "通过被需要和抓住来确认自己存在", "把温柔给出去而不索取，怕成为负担", "用自己的频率理解世界，用奇怪方式靠近", "安全感靠边界与确定维持，先划红线再靠近", "用挡在前面来爱人，把对方排在自己前面", "不让关系沉下去，用轻松把人托起来"];
+const readings = {"重力系": {"body": ["你是一个不大会把人推开的人。别人递东西你会接，会说谢谢，第二天还记得还回去；你有自己的节奏，但那节奏里总留着一块位置给别人，因为富有包容心的人就是这样的。你不擅长撒娇，也不习惯示弱，但你从不假装不需要人——这一点很关键，因为重力系最怕的，就是给不出去。所以你吸引到了重力系。", "ta 会很快开始对你上心。先是你加班那天多出来的一杯热的，后来是你随口说过的一家店，再后来是你几点下班他都记得。他的喜欢长这样：声势并不浩大，但都会落实到实处。你起初以为只是他人好，等到某天发现自己的日程里到处是他的痕迹，才知道也许这不是热心，是对自己的偏爱。", "刚认识时两人的感受是不对称的：你觉得这个人挺周到，他觉得你接受了他的爱，就等于也接受了他的人。你们之间的氛围是温水煮青蛙的感觉，是你某天下班发现他在楼下，忽然觉得自己好像已经无法甩掉ta了。", "相处里 ta 是主动方，也是付出方；你是接受方，也是包容方。你要包容的是他的重量：一天无数条的消息、什么都想替你安排好。ta的爱浓郁且充满安全感，你有时候会觉得ta好像在把自己当作一个君主来追随，同死生，轻去就。在你有一天脑子里生出也许你以后会离开ta的想法时，可千万不要让ta知道，因为对于ta来说，既然决定和你在一起一辈子，就是差一年，差一个月，一天，一小时，都不算一辈子。"], "feature": "你们之间的氛围是温水煮青蛙的感觉，是你某天下班发现他在楼下，忽然觉得自己好像已经无法甩掉ta了。", "hooks": ["会接受、会回应，不太好意思直接拒绝别人。", "你有自己的生活，让他方向介入你的生活。", "轻浮系、电波系。他们要的是心跳和新鲜，你身上没有抓马感，只有秋裤扎进袜子里的稳定感，ta们靠得再近也不会动心，因为ta们追求的是新鲜。"], "quotes": ["我只有你一个,你也可以只有我一个吗。", "说好一辈子，差一天都不算。", "我不是缠着你，我就是确认一下你还在。", "你先忙你的，我不累，不生气，不难过。", "你要走，把我也带走。"]}, "轻浮系": {"body": ["你是一个很淡定人。别人说话绕，你听得懂，但懒得揭穿。你有自己的乐子，一个人的周末也能过好。你不喜欢要承诺，也并不相信。感情里你更需要的是自由——这在你看来是体面，在轻浮系看来是合拍。你要的不是海誓山盟的感情和保证，是ta只要随时可以到你身边来陪伴你就够了。所以你吸引到了轻浮系。", "ta 会开始每天出现在你消息列表最上面，但从不提前约好下一次。ta约你看电影，看完感觉两个人之间似乎感情也没有升温；ta半夜发一句没头没尾的话，你也不会猜测和过度的共情。你以为ta不上心，但其实ta怕说清了就得负责，负责了就可能失去。所以你越是松弛着，ta越是敢停在你身边。", "刚认识时你笑他吊儿郎当，ta笑你太正经。你们感情的引力像来回拉扯的磁铁：ta退半步你就靠近一点，你一靠近ta又退——两个人都没说破，但都在等对方的消息。", "相处里 ta 是主动方，但只主动到半步；你是包容方，包容ta的迟到、ta的“再说吧”、ta不肯给的准话。真正决定这段关系的人是你：你只要不追，ta反而会慢慢走近；你一急，ta就跑。可能刚开始你会有些沮丧，觉得ta像想抓又抓不住的羽毛，也许还会在感性的时候流出泪水，但哭完后又感觉其实好像你们之间也就这样了，看见你的泪水之后的ta呢？不知道，也许ta心里有有些触动，也许也没有。但是一根沾了泪水的羽毛，还能飞得多远呢？"], "feature": "你们感情的引力像来回拉扯的磁铁：ta退半步你就靠近一点，你一靠近ta又退——两个人都没说破，但都在等对方的消息。", "hooks": ["松弛。良好的心态和包容力。", "你有丰富的精神世界。你不靠感情之间的拉扯活着，这在ta眼里很性感。", "地雷系、依赖系。他们要一句准话、要一个固定位置，要强力的控制欲。你身上这种“天高任海阔”的气质，ta们不会动心。"], "quotes": ["我是真的无所谓。", "你好可爱，可以喜欢我吗。", "我可以陪你一会，因为我现在蛮喜欢你的。", "认真这两个字，有点过于重了吧。", "我跑得快，是因为我怕被留下。"]}, "郁娇系": {"body": ["你是一个情绪很稳定的人。消息看见了一定会回，话一定会说清楚，不敷衍也不吊着别人；你不擅长哄人，但你不会突然玩消失。你身上有一种让人放心的东西——不是温柔，是安全。你不轻易许诺，但你说过的话都会尽力去做到。所以你吸引到了郁娇系。", "ta 会开始反复确认。半夜问你睡了吗，其实是想知道你还醒着；一天里问好几次“你是不是不喜欢我了”；你一句普通的“早点睡”，ta能记一个星期。ta的喜欢浓度很高，高到你会累，也会心软——因为你知道ta不是作，是害怕你会离开ta。你会一边觉得被需要着，一边偷偷想喘口气。", "刚认识时你被ta的浓度吓了一下，ta被你的稳定吸住了。引力是天雷勾地火：ta那头烧得旺，你这头被点着，火就燎到自己身上去了。等你反应过来，已经陷进去了。这种开头通常很甜，也通常过程也容易很有复杂和非凡的体验。", "相处里 ta 是主动方，也是索取方；你是包容方，也是守护那一方。你要练的不是更耐心，是设立边界：在ta问第三遍你爱不爱ta的时候把手伸过去，同时告诉ta，你也有需要被照顾的时候，而ta你相信ta同样一定有能力学会照顾你。在ta眼里，痛苦和被爱的感觉是类似的，只要被关注，无论好的坏的，ta都能品尝出一丝爱意。至于ta认为的到底是不是对的，不知道，也许是呢？但有一点可以肯定，遇见你之后，ta不再追求那种感觉了。"], "feature": "引力是天雷勾地火：ta那头烧得旺，你这头被点着，火就燎到自己身上去了。", "hooks": ["稳定回应，拯救欲。", "你会把话说得让ta听懂，不让ta胡乱猜。", "清醒系、傲沉系。ta们要的是空间和体面，你这种“稳稳在场”的稳定，在ta们眼里反而没劲，靠近也不会动心。"], "quotes": ["我没事。", "你能不能再看我一眼。", "是我成了你的负担吗。", "我偷偷发给过你一句话，只不过撤回了。", "你走的时候，提前告诉我好不好。"]}, "傲沉系": {"body": ["你是一个不要求ta人对自己完全坦诚的人。别人不愿说的，你不会逼迫对方；别人脸色不对，你会换个话题，而不是追着问“你怎么了”。你不急着要别人的反应，也不把沉默当成拒绝——这一点很少有人做得到。你甚至懒得解释自己为什么不问，因为你觉得这不是任何人交往的重点。所以你吸引到了傲沉系。", "ta 会先摆出冷淡的姿态，再一点点漏出热情。嘴上永远是“随便”“都行”，但是背地里做了很多关于你的功课：你随口提过的东西，某天出现在你桌上，但没写谁给的；你受不了ta说的某句话，ta当时看起来不在意，以后却再也没有说过。ta喜欢的人长这样：不说，但一直做，就像ta自己一样。你常常是最后一个知道ta在意你的人。", "刚认识时你觉得ta冷，但ta早就觉得你有些特别。引力像冰面下的暗流：表面一动不动，底下早就波涛汹涌。真正的转折往往是ta突然说一句很直接的话，说完自己先仓皇而逃。你会反复想那句话的意思，然后恍然大悟。", "相处里 ta 是被动方，你是主动方——主动破冰、主动开口、主动把话递到他嘴边。你也是包容方，包容ta的不说、ta的别扭、ta那种明明在意却装作不在意。你有时候觉得ta像个榴莲，有着坚硬的外壳和无比柔软的内心。ta经常会有些毒舌，经常从你旁边偷偷路过时损你两句，等你被惹毛了想扇ta一巴掌，一转身，却意外抓住了ta坚硬外壳里那个热烈跳动的心脏。你要练的是在ta毒舌的时候，直白的表达你自己对ta的感情，打断ta的施法，这个时候你就会收获一个毛茸茸的ta。"], "feature": "引力像冰面下的暗流：表面一动不动，底下早就波涛汹涌。", "hooks": ["不逼迫、不拆穿。", "你擅长等待，等到ta愿意自己说。", "郁娇系、守护系。一个要不断被确认，一个习惯照顾人，两种都会把ta的退路堵死，ta不会动心。"], "quotes": ["随便，都行，你定。", "你还蛮笨的嘛，不过配我刚好。", "谁在意你了，想太多。", "我只是顺手的，看不出来吗。", "我不说，你就不问吗。"]}, "深海系": {"body": ["你是一个安静但内里汹涌的人。你不急着定义关系，也不靠热闹来推动自己的感情；你能一个人待着，也能在别人不说话的时候坐在旁边不尴尬。你身上有一种少见的耐心——像安静漂浮在水上的水生物，不把沉默当作危机。你不觉得安静需要被填满，这让很多人第一次敢在你面前不说话。所以你吸引到了深海系。", "ta 会慢慢接近你。深夜发一段很长的话，又撤回；记住你所有习惯，比如你不吃香菜，不喝牛奶；不说想你，但会突然出现在你楼下。ta的喜欢是水下的，你看不见，可每次你回头，你们的目光都会对视。你后来觉得，那种不声不响的对视，是你们慢慢靠近的第一步。", "刚认识时你话不多，ta也不多，但你们都不觉得难熬。引力是无声的吸附，不响，但一直有力量。类型偏细水长流——你们的感情不是突然开始的，是慢慢显影的。", "相处里你们都不太主动，最后常常是你先开口。你是主动方，也是包容方：包容ta的慢、ta的沉默。你要练的是在ta的沉默里读到答案，而不用纠结ta的一句解释。你可能会觉得ta有些不在意你，但有一天等你不小心看见了ta日记，而里面密密麻麻都关于你，你可能会突然发现，ta也许给不了你直白的语言和充沛的情感，但ta对你的感情正如看不到底的深海，一直都深深的爱着你。"], "feature": "类型偏细水长流——你们的感情不是突然开始的，是慢慢显影的。", "hooks": ["受得住沉默。", "看到你的稳定，ta才敢慢慢来。", "轻浮系、电波系。ta们要热闹、要频率对得上，你的安静在ta们那里只是一片空场，不会动心。"], "quotes": ["算了，说了你也不懂。", "我没事，就是有点累。", "我不知道说什么。", "你问吧。", "我在呢。"]}, "清醒系": {"body": ["你是一个有自己节奏的人。不查岗也不追问。不在对方忙的时候故意吸引ta的注意力；你既说清楚自己的事，也不多余替别人安排。你不靠黏人证明感情，也不靠情绪要回应——这是真真的本自具足，在很多人眼里是冷淡，在清醒系眼里是智慧。你不觉得爱一个人就必须让对方也以同样的力度爱你。所以你吸引到了清醒系。", "ta 会开始主动报备行程，虽然ta自己以前觉得没必要，但你不一样；你说“随便”，ta会给你很多个方案；你忙的时候ta不打扰，但你收工那一刻ta会出现。ta对你的喜欢长这样：不浪漫，但关于你的每一件事情ta都记在心里。ta不会直白的说想你，这是ta给自己设置的防沉迷系统。", "刚认识时你觉得他礼貌、有距离，ta觉得你省心、好相处。你们是棋逢对手，越聊越近——你们都不爱绕弯，而且相信理性的力量。所以进度会比较快，因为没有猜来猜去那一段，ta直接跳到了说明白自己的个人条件，等你回应。", "相处里 ta 是主导方，你是被推着走的那个；ta是主动方，你是包容方，包容ta的理性、ta的不浪漫、ta那些“话得说清楚”的坚持。你要练的是偶尔不讲道理一次，等到ta的理性和感性打架的时候，ta就会意识到，ta的防沉迷系统似乎失效了。"], "feature": "你们是棋逢对手，越聊越近——你们都不爱绕弯，而且相信理性的力量。", "hooks": ["智慧、有分寸。", "你不拿情绪当武器，ta就不用设防。", "郁娇系、电波系。一个要反复确认，一个根本不按逻辑走，你这种“什么都不会失控”的样子，ta们不会动心。"], "quotes": ["就是因为我看清楚了，所以我才不下场。", "先想最坏的结果，再决定要不要喜欢。", "可能是太喜欢你了，我最近不太像自己。", "边界不是防你，是防我自己。", "结局我早就演完了。"]}, "依赖系": {"body": ["你是一个事事有回应的人。当下没空回的消息一直会记得回，答应的事会记着，别人赖着你的时候你也不会烦；你可能嘴上说“你怎么这么黏”，但你不会真的走开。你身上有一种舍我其谁的耐力，这恰好是依赖系最想要的东西。你身上有一种“门没锁”的感觉，所以你吸引到了依赖系。", "ta 会很快把你放进生活的中心。你随口说的事，ta记着并且做了，还想下次做的更好给你看；一天里问好几次“你在干嘛”；你说一句“最近有点累”，ta能把自己的安排全改掉，专心研究你的情绪。ta的喜欢很实在，也很重：你把ta当成了那个不会走路的人。ta把你当成了退路，而你还挺受用的。", "刚认识时你觉得ta有点黏，ta觉得你看起来不像是会丢下ta的人。ta的靠近方式是藤蔓式缠绕，一点一点绕上来，等你发现已经绕了好几圈。但是这种缠绕不疼，所以你也觉得无所谓。", "相处里 ta 是主动方，也是索取方；你是包容方，也常常是被消耗的那一方。你要练的是早点设界：告诉ta你也会累、也需要自己的时间，而不是等到某天突然消失。消失对ta是最狠的一种回答。但如果你喜欢呢？那很好了，ta始终会像一只考拉一样黏在你的身上，这听起来挺浪漫的，因为一直在一起，就是最浪漫的事。"], "feature": "ta的靠近方式是藤蔓式缠绕，一点一点绕上来，等你发现已经绕了好几圈。", "hooks": ["事事有回应。", "你的耐心。", "轻浮系、清醒系。一个随时能走，一个从不需要人，你身上这种“一直在”的东西，ta们接不住，也不会动心。"], "quotes": ["你在干嘛。", "你别走，我一个人不行。", "只要你不在，我就开始想很多。", "想和你一直呆在一块。", "只要你在，我什么都可以。"]}, "月光系": {"body": ["你是一个不索取的人。难过的时候你会自己消化一半再说，需要帮忙的时候你会先想“会不会麻烦别人”；你不把情绪丢给别人，但是却能共情到别人。你身上有一种干净的独立，让人靠近的时候没有压力。你不太会哭着求人留下来，你只会自己走开。所以你吸引到了月光系。", "ta 会安静地为你做很多事，然后退到一边。帮你把事做完，但是不会在你面前提起；至于为什么会被你吸引？或许是发现了你身上有和ta有些相似的特点。ta喜欢你的方式是照亮型的：不求回应，只求你别受苦。你甚至不确定那算不算喜欢，因为ta从不对你要求什么。", "刚认识时你觉得ta总是帮助你，但是和太阳夺目的感觉不同，ta身上有种淡淡的气氛，就像月晕一样。ta接近你的方式并不大张旗鼓，因为ta觉得你不需要ta也能活得很好，那么对你付出就是ta自己的事。你们之间的氛围是月色式的，暗暗的，朦胧的感觉，但一抬头就清晰的看见ta。", "相处里 ta 是主动付出方，你是接受方；ta是包容方，你是那个被照顾的人。真正的问题是没有人照顾ta。这段关系能不能长久，取决于你有没有一天忽然问ta一句“那你呢”。这一句比任何表白都重要，在这之后ta还是不会要求你为ta做什么，因为ta还是远在天边的月亮，但从此以后ta的月光只独照你一个人。"], "feature": "你们之间的氛围是月色式的，暗暗的，朦胧的感觉，但一抬头就清晰的看见ta。", "hooks": ["不索取、自己有能量。", "你不把别人情绪垃圾桶。", "依赖系、地雷系。一个要不停地被回应，一个要把每句话钉死，你这种“我没事”的轻，ta们不会动心。"], "quotes": ["我照着你，你别抓我。", "不用说谢谢，我也没做什么。", "你过得好就行，我不重要。", "我可以一直在，但别靠太近。", "月亮不落地，才一直亮着。"]}, "电波系": {"body": ["你是一个轻松的人。别人说些没头没尾的话，你不会皱眉，反而顺着接一句；你不要求每句话都有解释，也不拿“你正常一点”去纠正谁。你身上有一种罕见的松弛：奇怪在你这里不是缺点，是有意思。你甚至会觉得，太正常的人反而没什么可聊的。所以你吸引到了电波系。", "ta 会用只有他能想到的方式靠近你。发一首很难懂的歌；用一句只有你们两个人懂的话给你起外号；半夜两点说“出来吧”，地点还很奇怪。ta的喜欢不是很常规，但每一次你居然有点能get到，抽象组合说的就是你们俩了。", "刚认识时你觉得这人有点怪，总是跑过来说一些没头没尾的话。ta觉得你居然没被吓跑，因为ta知道自己表达喜欢的方式比较奇特。你们是同频共振，不需要铺垫，脑电波对上了就通了。你们关系的转折类型比较突然——某天ta说了句什么，你忽然觉得就是ta了。", "相处里 ta 是主动方，用ta的方式主动；你是包容方，包容ta的跳脱、ta那些别人听不懂的话。你要练的是偶尔问一句“你刚才那句是什么意思”，ta会很高兴，因为你居然愿意多问一句，说明你在乎ta。但是只有你知道，你是随便问的，你对ta的跳脱早就已经习以为常，因为ta看起来真的很像一个ADHD患者。"], "feature": "你们是同频共振，不需要铺垫，脑电波对上了就通了。", "hooks": ["你也很跳跃。", "你不要求ta正常。", "清醒系、依赖系。一个要逻辑，一个要稳定节奏，你的“怪”在他们那里只是乱，不会动心。"], "quotes": ["突然想你了，我窗户上放着一只小黄鸭。", "你听懂了吗，没懂也没关系。", "今天不想说话，明天吃什么。", "频率对上了，就不用解释。", "土豆泥拌3号钢筋混凝土是我喜欢你的样子。"]}, "地雷系": {"body": ["你是一个边界清晰的人。答应的事会做到，说不行就是不行，说一百遍也是不行；你不占人便宜，也不让人占你的。你身上有一种清楚的边界感——在很多人眼里这叫较真，在地雷系眼里这叫可以放心靠近。你不喜欢含糊，因为含糊最后总要有人吃亏。所以你吸引到了地雷系。", "ta 会先把界限讲清楚，讲完还怕自己太麻烦；会突然问你“你是不是有事没说”；生气的时候会突然安静，安静到你主动发现。ta的喜欢带着一点试探：ta要先确认你不会突然消失、不会说话不算数，才敢跑到你的跟前。ta试探的方式很多，因为ta很敏锐。", "刚认识时你觉得ta看起来有点凶，ta反倒觉得你终于像个说人话的人，非常欣赏你。你们之间带着一点契约感的引力，先有规矩，再有心跳。类型是先立规矩后动心——真正松动的转折，往往发生在某次你们有人越了线，对方却没炸。", "相处里 ta 是主动方，主动划线、主动讲清；你是包容方，包容ta的敏感、ta的直、ta那些听起来像警告的关心。你要练的是别把ta的直白当成攻击，那多半是ta对待怕失去珍贵的人的方式。ta凶的时候，往往是ta最没有安全感的时候。你会觉得ta像一个地雷，不小心踩到的人就会被炸成烟花飞上天，有兴致的时候你还会饶有兴致的观察ta，因为ta经常会自己一个人突然就引爆了。"], "feature": "类型是先立规矩后动心——真正松动的转折，往往发生在某次你们有人越了线，对方却没炸。", "hooks": ["说到做到。", "界限清楚，不含糊。", "轻浮系、浮力系。一个说不清界线，一个总把话托轻，你这种“每句都算数”的认真，ta们不会动心。"], "quotes": ["宝宝我没生气。", "别惹我哈，我现在有点怒了。", "我说不在乎，你还真信了。", "你先把话说清楚。", "生完气我自己也后怕。"]}, "守护系": {"body": ["你是一个肯示弱的人。累了会说累，不会硬撑；遇到不会的事你会开口问，而不是一个人憋着。你不觉得求助是丢脸，这一点让守护系觉得你身边终于有地方可以给ta站——ta最怕的，是没人需要ta。你的一句“帮我看看”，能让ta高兴一整天。所以你吸引到了守护系。", "ta 会开始替你挡。你说累，ta第二天把事情都安排好了；什么麻烦都先接过去，事后再告诉你；你问ta累不累，ta说没事。ta的喜欢你的方式是挡在你前面的那种：像秋日的暖阳，暖暖的洒在背上。ta不太喜欢说，就是喜欢为你做些什么；你后来是靠一件件细节才拼出ta喜欢你的心的。", "刚认识时你觉得ta可靠，身上还有种温暖的感觉。ta觉得只要你需要别人，ta一定会当那个人。ta的气质很安定，你就算不是一见钟情，也会渐渐发现自己离不开。你们的感情类型偏后方渐生的依赖——感情不一定是从心动开始的，但是是从“有你在我就放心”开始的。这种感情起步很慢，但一旦起来就很难断。", "相处里 ta 是主动方，也是承担方；你是接受方，也是包容方。你要包容他的硬，也要练一件事：提前预判在ta撑不住的时候，先把肩膀递过去，因为ta一直扛，但不会说。你有时觉得ta甚至有种已婚的气质，因为ta做的很多事情都很接地气，小满胜万全，你们的感情有种秋裤扎进袜子里的扎实感。"], "feature": "你们的感情类型偏后方渐生的依赖——感情不一定是从心动开始的，但是是从“有你在我就放心”开始的。", "hooks": ["会求助、愿意被保护。", "你不把ta的付出当理所当然。", "电波系、傲沉系。一个不按他的路子走，一个从不肯示弱，你这种“愿意被照顾”的样子，ta们不会动心。"], "quotes": ["你歇着，我来。", "我没事，你顾好你自己。", "有事第一个找我。", "我挡得住，找我就好啦。", "被你需要，我才有用嘛。"]}, "浮力系": {"body": ["你是一个注重平衡感的人。人群里你总是会顾及到整体的气氛，不会把整间屋子的气氛带歪；你会自嘲，会接玩笑，会让旁边的人不至于手足无措。你身上有一种让人安心的能力——这在浮力系眼里，是最舒服的东西。你不喜欢让场面扩散成一场灾难，而ta也是。所以你吸引到了浮力系。", "ta 会在你低落的时候不跟你讲道理，只待在你旁边讲笑话；什么时候找ta都在，ta总是能陪伴你；虽然一聊到重的东西ta就换话题，但还是会和你一直说话。ta对你的喜欢是托着你，不让你的话题沉下去，也不逼你表现成ta心中的样子。ta知道你需要的不是讲道理，是有人陪着你。", "刚认识时你觉得ta好笑，而且笑话也并不有攻击力，是那种很有分寸的搞笑，这种搞笑被叫做幽默。ta觉得你不扫兴，只要知道ta在讲笑话，不管好不好笑你都会笑。你们之间的感情引力像浮力，不激烈，但一直有力。感情类型偏细水长流——不是很有激情的那种，是越处越离不开的那种。你们的关系不靠戏剧性维持，靠的是每次恰到好处的亲密。", "相处里 ta 是主动方，主动逗你玩、主动缓和关系；你是被托着的那一个，也是包容方。你要练的是允许他狠狠的依赖你一次：ta也有难过的时候，只是习惯了先照顾你的情绪。ta原本像湖中间的轻船，随风来，随风去。但当你发现ta其实也很有自己的想法，并且尊重和理解ta，这艘小船就会多一个可以靠岸的渡口，而你从此就是ta靠岸的唯一一个理由。"], "feature": "你们之间的感情引力像浮力，不激烈，但一直有力。", "hooks": ["不消极、会自救。", "你接得住玩笑，也不拿情绪压制人。", "重力系、地雷系。一个太密太重，一个要把每句话钉死，你这种“轻轻托住”的方式，ta们不会动心。"], "quotes": ["我是你的，又有什么意义。", "别把气氛弄沉，笑一个。", "我不绑你是为了让你也别绑我。", "难过就说，但别沉默。", "我可以靠岸，但得让我随时能启航。"]}};
+let draw;
+const screen = document.querySelector('#screen');
+const answers = [];
+let step = -1;
+function render(focus = true) {
+  const page = screen.closest('main');
+  delete page.dataset.texture;
+  delete page.dataset.result;
+  delete page.dataset.light;
+  if (step < 0) {
+    screen.innerHTML = '<div class="hero" aria-hidden="true"><div class="orbit"><div class="disc"></div></div><i class="pixel"></i><i class="pixel"></i><i class="pixel"></i></div><h1 tabindex="-1">你容易被十二系<br>哪类人喜欢？</h1><p>从你在关系里的日常习惯，看看哪三类人更容易被你吸引。</p><p class="meta">48 道情境题</p><button class="primary" data-action="start">开始测试</button><a class="gallery-link" href="?characters">查看十二系角色</a>';
+  } else if (step < questions.length) {
+    const [question, options] = questions[step];
+    const choices = options.map(([option], index) => `<button type="button" class="choice" data-action="answer" value="${index}" aria-pressed="${answers[step]===index}">${option}</button>`).join('');
+    screen.innerHTML = `<p class="meta">第 ${step + 1} 题，共 ${questions.length} 题</p><progress aria-label="答题进度" value="${step + 1}" max="${questions.length}"></progress><h2 id="question" tabindex="-1">${question}</h2><fieldset aria-labelledby="question">${choices}</fieldset><button class="back" data-action="back">${step === 0 ? '返回首页' : '上一题'}</button>`;
+  } else {
+    const scores = results.map(() => 0);
+    let neutralCount = 0;
+    answers.forEach((answer, index) => {
+      const [, main, secondary] = questions[index][1][answer];
+      if (main === null) {
+        neutralCount++;
+        return;
+      }
+      scores[main] += 3;
+      scores[secondary] += 1;
+    });
+    const top = scores.map((_, index) => index)
+      .sort((a, b) => scores[b] - scores[a] || a - b).slice(0, 3);
+    const total = scores.reduce((sum, score) => sum + score, 0);
+    if (!total) {
+      screen.innerHTML = '<h2 tabindex="-1">你给的线索不多</h2><p>这次所有选择都是中立项。可以修改几道答案，或重新测试。</p><button class="primary" data-action="restart">重新测试</button><button class="back" data-action="back">返回修改答案</button>';
+      screen.querySelector("h2").focus();
+      window.scrollTo(0, 0);
+      return;
+    }
+    const exact = scores.map(score => score * 100 / total);
+    const percentages = exact.map(Math.floor);
+    const remainders = scores.map((_, index) => index).sort((a, b) =>
+      (exact[b] - percentages[b]) - (exact[a] - percentages[a]));
+    const remaining = 100 - percentages.reduce((a, b) => a + b, 0);
+    remainders.slice(0, remaining).forEach(index => percentages[index]++);
+    const [name] = results[top[0]];
+    const [base, glow, accent, texture] = resultThemes[name];
+    const [, art, symbolImage] = roster[top[0]];
+    page.style.setProperty('--result-base', base);
+    page.style.setProperty('--result-glow', glow);
+    page.style.setProperty('--result-accent', accent);
+    page.dataset.texture = texture;
+    page.dataset.result = name;
+    if (name !== "依赖系" && name !== "重力系" && name !== "傲沉系") page.dataset.light = "";
+    const portrait = art ? '<figure class="character"><img src="' + art + '" alt="' + name + '的像素形象"></figure>' : '';
+    const bars = top.map((type, index) => `<li><span>${results[type][0]}</span><strong>${percentages[type]}%</strong><progress aria-label="${results[type][0]}" value="${percentages[type]}" max="100"></progress></li>`).join('');
+    const pairingRows = [['●','双箭头'],['◇','他单方面喜欢你'],['○','你会追得很累'],['×','容易变成欢喜冤家']]
+      .map(([symbol, label]) => {
+        const matches = pairings[top[0]].flatMap((value, index) => value === symbol ? [results[index][0]] : []);
+        const portraits = roster.filter(([character]) => matches.includes(character))
+          .map(([, image]) => `<img src="${image}" alt="" aria-hidden="true">`).join("");
+        return `<div class="pairing-group"><dt>${label}</dt><dd>${matches.join("、") || "暂无典型配对"}
+          ${portraits ? `<div class="pairing-portraits">${portraits}</div>` : ""}</dd></div>`;
+      }).join('');
+    const {body,feature,hooks,quotes} = readings[name];
+    if (!draw || draw.name !== name) draw = {name, quote: quotes[Math.floor(Math.random()*quotes.length)]};
+    const icons=['0011100/0111110/1100011/1100011/0111110/0011100/0111110','0110110/1111111/1111111/0111110/0011100/0001000','0001000/0011100/0011100/1111111/0011100/0011100/0001000','0100010/1110111/0101010/0011100/0001000/0011100/0001000'];
+    const stamp=i=>`<div class="seal" aria-hidden="true"><svg viewBox="0 0 7 7" shape-rendering="crispEdges">${icons[i].split('/').map((row,y)=>[...row].map((v,x)=>v==='1'?`<rect x="${x}" y="${y}" width="1" height="1"/>`:'').join('')).join('')}</svg>0${i+1}</div>`;
+    const prose=t=>{
+      const cuts=[...t.matchAll(/。/g)].map(m=>m.index+1).filter(n=>n>24&&n<t.length-22);
+      const n=cuts.sort((a,b)=>Math.abs(a-t.length/2)-Math.abs(b-t.length/2))[0];
+      return n?t.slice(0,n)+'</p><p>'+t.slice(n):t;
+    };
+    const story = ['你是什么样的人','ta 为什么喜欢你','你们认识的时候','你们相处的时候'].map((heading,i) =>
+      `<section class="card reading story">${stamp(i)}<h3>${heading}</h3><p>${prose(i===2 ? body[i].replace(feature,'') : body[i])}</p>${i===2 ? `<strong class="pull">${feature}</strong>` : ''}</section>`).join('');
+    screen.innerHTML = `<section class="reveal"><div class="portrait">
+      <div class="halo" aria-hidden="true"></div>
+      <i class="pixel" aria-hidden="true"></i><i class="pixel" aria-hidden="true"></i><i class="pixel" aria-hidden="true"></i>
+      <div class="result-symbol" aria-hidden="true"><img src="${symbolImage}" alt=""></div>
+      </div><h2 tabindex="-1">你容易吸引<strong>${name}</strong></h2>${portrait}</section>
+      ${neutralCount > 20 ? '<p class="card reading">你给的线索不多，这一版只说了七成</p>' : ''}
+      ${story}
+      <article class="card reading guide"><h3>你的心动磁场说明书</h3>
+      <ol><li>${hooks[0]}</li><li>${hooks[1]}</li></ol><h3>吸引力盲区</h3><p>${hooks[2]}</p></article>
+      <details class="card reading bonus"><summary>${name} · 点开语录盲盒</summary><strong>“${draw.quote}”</strong></details>
+      <h2>最容易被你吸引的三类人</h2><p>占十二系总得分的比例，仅展示前三名</p><ol class="matches">${bars}</ol>
+      <h2>谁跟你互相吸引</h2><p>以${name}为起点，看看不同角色之间的互动</p><dl class="card reading pairings">${pairingRows}</dl>
+      <button class="primary" data-action="restart">重新测试</button><button class="back" data-action="back">返回修改答案</button><a class="gallery-link" href="?characters">查看十二系角色</a>`;
+
+  }
+  if (focus) {
+    screen.querySelector('h1, h2').focus({preventScroll:true});
+    window.scrollTo(0, 0);
+  }
+}
+let advancing=false;
+screen.addEventListener('click', event => {
+  if(advancing) return;
+  switch (event.target.dataset.action) {
+    case 'start': step = 0; break;
+    case 'answer': {
+      advancing=true;
+      answers[step]=Number(event.target.value);
+      screen.querySelectorAll('.choice').forEach(el=>el.setAttribute('aria-pressed',String(el===event.target)));
+      setTimeout(()=>{step++; advancing=false; render()},260);
+      return;
+    }
+    case 'back': step--; break;
+    case 'restart': draw = null; answers.length = 0; step = -1; break;
+    default: return;
+  }
+  render();
+});
+if (new URLSearchParams(location.search).has('characters')) {
+  screen.innerHTML = '<a class="gallery-link gallery-return" href="./">返回测试</a><h1>十二系角色图鉴</h1><div class="roster">' +
+    roster.map(([name, art, symbol, color]) =>
+      '<article style="--character-color:' + color + '"><img class="motif" src="' + symbol +
+      '" alt=""><h2>' + name + '</h2><img class="roster-image" src="' + art + '" alt="' + name + '"></article>'
+    ).join('') + '</div>';
+} else {
+  render(false);
+}
+</script>
+</html>
